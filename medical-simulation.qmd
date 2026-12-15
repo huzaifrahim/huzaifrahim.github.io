@@ -1,0 +1,27 @@
+---
+title: "Interactive Soft-Tissue Contact Simulation"
+---
+
+## Overview
+
+An interactive 3D prototype simulating contact between a surgical instrument and deformable soft tissue.
+
+The project explores how contact detection, force calculation, deformation and numerical integration can be combined in a real-time simulation.
+
+## Live Demonstration
+
+[Open Interactive Simulation](https://huzaifrahim.github.io/interactive-medical-simulation/)
+
+[Watch Video Demonstration](https://www.youtube.com/watch?v=u7nPtCj2wrQ)
+
+[View Source Code on GitHub](https://github.com/huzaifrahim/interactive-medical-simulation)
+
+## Physical Model
+
+## Contact Detection and Force Calculation
+
+## Numerical Integration
+
+## Implementation
+
+## Limitations

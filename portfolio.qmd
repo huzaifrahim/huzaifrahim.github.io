@@ -117,6 +117,6 @@ Selected research projects from my Master's and PhD work, focused on **granular 
 - Simulated tissue deformation using semi-implicit Euler integration
 - Visualised contact forces and deformation interactively
 
-[Live Simulation →](https://huzaifrahim.github.io/interactive-medical-simulation/) · [Video Demonstration →](videos.html) · [GitHub →](https://github.com/huzaifrahim/interactive-medical-simulation)
+[Live Simulation →](https://huzaifrahim.github.io/interactive-medical-simulation/) · [Video Demonstration →](videos.html) · [GitHub →](https://github.com/huzaifrahim/interactive-medical-simulation) · [Project Details →](medical-simulation.html)
 
 ---
