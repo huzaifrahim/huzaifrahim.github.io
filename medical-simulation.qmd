@@ -1,12 +1,10 @@
----
-title: "Interactive Soft-Tissue Contact Simulation"
----
+# Interactive Soft-Tissue Contact Simulation
 
 ## Overview
 
-An interactive 3D prototype simulating contact between a surgical instrument and deformable soft tissue.
+An interactive 3D prototype simulating contact between a spherical surgical instrument and deformable soft tissue.
 
-The project explores how contact detection, force calculation, deformation and numerical integration can be combined in a real-time simulation.
+The project demonstrates how contact detection, force calculation, elastic deformation and numerical integration can be combined in a real-time simulation.
 
 ## Live Demonstration
 
@@ -18,10 +16,56 @@ The project explores how contact detection, force calculation, deformation and n
 
 ## Physical Model
 
+The tissue is represented by a two-dimensional grid of 2,025 nodes (45 × 45), connected by springs.
+
+- Each node represents a point with mass.
+- Springs connect neighbouring nodes and resist changes in their separation.
+- The outer boundary is fixed.
+- Spring stiffness controls elastic resistance.
+- Damping reduces unwanted oscillations.
+
+This mass-spring approach provides a computationally simple way to demonstrate deformable surface behaviour.
+
 ## Contact Detection and Force Calculation
+
+A spherical instrument tip moves vertically towards the tissue surface.
+
+Contact is detected by evaluating the overlap between the instrument and tissue nodes. When penetration occurs, a penalty-based contact force is applied to the affected nodes.
+
+The contact response is controlled by a contact stiffness parameter. Increasing this parameter produces a stronger response to penetration.
 
 ## Numerical Integration
 
+The simulation uses semi-implicit Euler integration to update the motion of the tissue nodes.
+
+At each time step:
+
+1. Calculate spring and damping forces.
+2. Calculate contact forces.
+3. Update nodal velocities using the resulting forces.
+4. Update nodal positions using the new velocities.
+
+A fixed time step is used for the physics calculations, independently of the visual rendering.
+
 ## Implementation
 
+The prototype was developed using:
+
+- **JavaScript** – physics calculations and simulation logic.
+- **Three.js** – interactive 3D visualisation.
+- **HTML and CSS** – interface and controls.
+- **WebGL** – browser-based graphics rendering.
+
+The interface displays the tissue deformation and contact-related quantities during interaction.
+
 ## Limitations
+
+This is an educational and engineering prototype, not a clinically validated medical simulator.
+
+- The tissue model uses simplified mass-spring mechanics rather than a full finite-element formulation.
+- Contact is simplified and does not represent a complete 3D surface-contact formulation.
+- Material parameters are illustrative and are not calibrated to biological tissue.
+- The model does not include realistic tissue heterogeneity, cutting or tearing.
+- Forces are expressed in model units, not calibrated physical units.
+
+Further development could include more advanced constitutive models, improved contact mechanics, parameter calibration and integration with haptic devices.
