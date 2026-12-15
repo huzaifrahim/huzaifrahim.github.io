@@ -301,3 +301,26 @@ The estimator removes noise and tracks the underlying state.
 
 ---
 
+---
+
+<!-- 15 -->
+### Interactive Soft-Tissue Contact Simulation | Medical Simulation
+
+Interactive 3D prototype simulating contact between a spherical surgical instrument and deformable soft tissue.
+
+The tissue is represented by a mass-spring model. Contact forces deform the surface, while spring stiffness and damping govern the dynamic response.
+
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:16px;">
+  <iframe
+    style="position:absolute;top:0;left:0;width:100%;height:100%;"
+    src="https://www.youtube.com/embed/u7nPtCj2wrQ"
+    title="Interactive Soft-Tissue Contact Simulation"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>
+
+[Live Simulation →](https://huzaifrahim.github.io/interactive-medical-simulation/) · [GitHub Source Code →](https://github.com/huzaifrahim/interactive-medical-simulation)
+
+---

@@ -107,3 +107,16 @@ Selected research projects from my Master's and PhD work, focused on **granular 
 [GitHub →](https://github.com/huzaifrahim/battery-digital-twin) · [Read more →](./projects/battery-digital-twin.qmd)
 
 ---
+
+## Interactive Soft-Tissue Contact Simulation
+
+**Real-time 3D simulation of surgical instrument contact with deformable tissue**
+
+- Developed a mass-spring model using JavaScript and Three.js
+- Implemented spring stiffness, damping and penalty-based contact forces
+- Simulated tissue deformation using semi-implicit Euler integration
+- Visualised contact forces and deformation interactively
+
+[Live Simulation →](https://huzaifrahim.github.io/interactive-medical-simulation/) · [Video Demonstration →](videos.html) · [GitHub →](https://github.com/huzaifrahim/interactive-medical-simulation)
+
+---
